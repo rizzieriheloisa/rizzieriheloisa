@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="banner.png" width="100%" alt="HR Design Lab">
+</p>
 <div align="center">
 
 # Heloisa Eyras Rizzieri
